@@ -1,0 +1,206 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+}
+
+/* ================= COMMON ================= */
+
+.home-box,
+.form-box,
+.dashboard-box{
+
+    width:100%;
+    max-width:420px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* ================= HEADINGS ================= */
+
+h1{
+
+    font-size:36px;
+
+    margin-bottom:15px;
+}
+
+p{
+
+    color:#cbd5e1;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+}
+
+/* ================= BUTTON GROUP ================= */
+
+.button-group{
+
+    display:flex;
+
+    gap:15px;
+}
+
+.button-group a{
+    flex:1;
+}
+
+/* ================= INPUTS ================= */
+
+input{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.12);
+
+    color:white;
+
+    font-size:16px;
+}
+
+input::placeholder{
+    color:#cbd5e1;
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        to right,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color:white;
+
+    font-size:17px;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(99,102,241,0.3);
+}
+
+/* ================= LOGIN BUTTON ================= */
+
+.login-btn{
+
+    background:linear-gradient(
+        to right,
+        #06b6d4,
+        #3b82f6
+    );
+}
+
+/* ================= MESSAGE ================= */
+
+.message{
+
+    background:rgba(255,255,255,0.1);
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+    color:#f8fafc;
+}
+
+/* ================= LINKS ================= */
+
+.bottom-link{
+
+    margin-top:20px;
+
+    color:#cbd5e1;
+}
+
+.bottom-link a{
+
+    color:#38bdf8;
+
+    text-decoration:none;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:500px){
+
+    .home-box,
+    .form-box,
+    .dashboard-box{
+
+        padding:30px 20px;
+    }
+
+    h1{
+
+        font-size:28px;
+    }
+
+    .button-group{
+
+        flex-direction:column;
+    }
+}
